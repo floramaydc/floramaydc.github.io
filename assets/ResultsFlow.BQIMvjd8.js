@@ -170,7 +170,7 @@ import{j as i}from"./jsx-runtime.DKcz5_Pg.js";import{r as z}from"./index.CaUodXN
           border: 1px solid rgb(var(--c-ink) / 0.12);
           border-radius: 0.5rem;
           background: rgb(var(--c-paper));
-          padding: clamp(0.75rem, 1.5vw, 1rem);
+          padding: clamp(0.45rem, 0.9vw, 0.65rem);
           box-shadow: 0 0.5rem 1.25rem rgb(var(--c-ink) / 0.06);
         }
 
@@ -305,12 +305,12 @@ import{j as i}from"./jsx-runtime.DKcz5_Pg.js";import{r as z}from"./index.CaUodXN
           border: 1px solid rgb(var(--c-ink) / 0.12);
           border-radius: 0.5rem;
           background: rgb(var(--c-paper));
-          padding: clamp(0.75rem, 1.5vw, 1rem);
+          padding: clamp(0.45rem, 0.9vw, 0.65rem);
           box-shadow: 0 0.5rem 1.25rem rgb(var(--c-ink) / 0.06);
         }
 
         .rf-date {
-          margin: 0 0 0.55rem;
+          margin: 0.1rem 0 0.35rem;
           text-align: center;
           font-family: "Libre Baskerville", Georgia, serif;
           font-size: clamp(1rem, 1.6vw, 1.25rem);
