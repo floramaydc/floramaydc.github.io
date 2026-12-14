@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="927" height="225" viewBox="190 60 927 225" role="img" aria-labelledby="title desc">
+  <title id="title">cd /toybox logo</title>
+  <desc id="desc">Transparent Toybox wordmark with three-ray spark.</desc>
+
+  <g transform="translate(190 225)">
+    <text x="0" y="0"
+      font-family="Inter, Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif"
+      font-size="150" font-weight="300" letter-spacing="-7" fill="#171A21">cd</text>
+
+    <text x="225" y="0"
+      font-family="Inter, Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif"
+      font-size="165" font-weight="500" fill="#FFB01F">/</text>
+
+    <text x="315" y="0"
+      font-family="Inter, Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif"
+      font-size="150" font-weight="500" letter-spacing="-7" fill="#171A21">toybox</text>
+
+    <g transform="translate(790 -120)">
+      <rect x="0" y="0" width="24" height="70" rx="12" fill="#B8643C"/>
+      <rect x="54" y="28" width="24" height="62" rx="12" transform="rotate(42 66 59)" fill="#FF8709"/>
+      <rect x="92" y="82" width="24" height="62" rx="12" transform="rotate(80 104 113)" fill="#F7BDF8"/>
+    </g>
+  </g>
+</svg>
